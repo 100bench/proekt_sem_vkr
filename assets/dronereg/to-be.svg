@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="602" viewBox="0 0 1220 602" role="img"><title>Повторная заявка · процесс с DroneReg</title><desc>Модель BPMN с дорожками оператора и платформы. Успешная проверка приводит к подтверждению и экспорту, замечания сохраняются в черновике.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="28" y="38" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="24" fill="#17334c">Повторная заявка · процесс с DroneReg</text>
+<rect x="22" y="63" width="1176" height="513" rx="0" fill="white" stroke="#abc0ce" stroke-width="2"/>
+<polyline points="22,265 1198,265" fill="none" stroke="#abc0ce" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="43" y="94" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#17334c">Оператор</text>
+<text x="43" y="297" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#17334c">Платформа DroneReg</text>
+<circle cx="80" cy="157" r="16" stroke="#17334c" stroke-width="2" fill="white"/>
+<text x="80" y="200" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">Получено задание</text>
+<rect x="143" y="123" width="169" height="68" rx="10" fill="#f3f7fa" stroke="#325c85" stroke-width="2"/>
+<text x="227.5" y="152.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Выбрать карточки</text>
+<text x="227.5" y="174.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">оператора и БВС</text>
+<rect x="357" y="123" width="188" height="68" rx="10" fill="#f3f7fa" stroke="#325c85" stroke-width="2"/>
+<text x="451.0" y="152.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Заполнить задание</text>
+<text x="451.0" y="174.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">и начать проверку</text>
+<rect x="615" y="123" width="192" height="68" rx="10" fill="#f3f7fa" stroke="#325c85" stroke-width="2"/>
+<text x="711.0" y="152.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Просмотреть итог</text>
+<text x="711.0" y="174.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">и подтвердить экспорт</text>
+<rect x="357" y="332" width="188" height="72" rx="10" fill="#ecf8f6" stroke="#14776c" stroke-width="2"/>
+<text x="451.0" y="363.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Сохранить редакцию</text>
+<text x="451.0" y="385.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">и проверить данные</text>
+<polygon points="711,344 735,368 711,392 687,368" fill="#fff9ea" stroke="#325c85" stroke-width="2"/>
+<text x="711" y="374" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="23" fill="#17334c">×</text>
+<rect x="867" y="332" width="196" height="72" rx="10" fill="#ecf8f6" stroke="#14776c" stroke-width="2"/>
+<text x="965.0" y="363.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Сформировать файл</text>
+<text x="965.0" y="385.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">для этой редакции</text>
+<circle cx="1122" cy="368" r="16" stroke="#17334c" stroke-width="4" fill="white"/>
+<text x="1122" y="411" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">Файл готов</text>
+<rect x="867" y="455" width="196" height="72" rx="10" fill="#ecf8f6" stroke="#14776c" stroke-width="2"/>
+<text x="965.0" y="486.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Сохранить замечания</text>
+<text x="965.0" y="508.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">к этой редакции</text>
+<circle cx="1122" cy="491" r="16" stroke="#17334c" stroke-width="4" fill="white"/>
+<text x="1122" y="534" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">Черновик сохранён</text>
+<polyline points="96,157 143,157" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="143,157 133.0,152.8 133.0,161.2" fill="#325c85"/>
+<polyline points="312,157 357,157" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="357,157 347.0,152.8 347.0,161.2" fill="#325c85"/>
+<polyline points="451,191 451,332" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="451,332 455.2,322.0 446.8,322.0" fill="#325c85"/>
+<polyline points="545,368 687,368" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="687,368 677.0,363.8 677.0,372.2" fill="#325c85"/>
+<text x="602" y="350" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">Результат</text>
+<polyline points="711,344 711,191" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="711,191 706.8,201.0 715.2,201.0" fill="#325c85"/>
+<text x="731" y="249" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">пройдено</text>
+<polyline points="807,157 965,157 965,332" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="965,332 969.2,322.0 960.8,322.0" fill="#325c85"/>
+<polyline points="1063,368 1106,368" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1106,368 1096.0,363.8 1096.0,372.2" fill="#325c85"/>
+<polyline points="711,392 711,491 867,491" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="867,491 857.0,486.8 857.0,495.2" fill="#325c85"/>
+<text x="723" y="450" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">замечания или</text>
+<text x="723" y="468" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">неполные данные</text>
+<polyline points="1063,491 1106,491" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1106,491 1096.0,486.8 1096.0,495.2" fill="#325c85"/>
+</svg>

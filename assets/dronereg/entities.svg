@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="764" viewBox="0 0 1160 764" role="img"><title>Модель данных · редакция заявки и результат проверки</title><desc>Логическая ER-модель. Редакция хранит снимки выбранных карточек. Результат ссылается на один набор правил. Документ связан с допустимой проверкой.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="28" y="38" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="24" fill="#17334c">Модель данных · редакция заявки и результат проверки</text>
+<rect x="28" y="236" width="255" height="94" rx="5" fill="white" stroke="#325c85" stroke-width="2"/>
+<rect x="29" y="237" width="253" height="33" rx="0" fill="#f3f7fa" stroke="#f3f7fa" stroke-width="2"/>
+<text x="40" y="259" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#17334c">Карточка оператора</text>
+<text x="40" y="290" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">PK operator_id</text>
+<text x="40" y="313" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">org_id, имя, реквизиты</text>
+<rect x="870" y="236" width="259" height="94" rx="5" fill="white" stroke="#325c85" stroke-width="2"/>
+<rect x="871" y="237" width="257" height="33" rx="0" fill="#f3f7fa" stroke="#f3f7fa" stroke-width="2"/>
+<text x="882" y="259" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#17334c">Карточка БВС</text>
+<text x="882" y="290" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">PK aircraft_id</text>
+<text x="882" y="313" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">org_id, модель, учётный №</text>
+<rect x="428" y="69" width="294" height="94" rx="5" fill="white" stroke="#325c85" stroke-width="2"/>
+<rect x="429" y="70" width="292" height="33" rx="0" fill="#f3f7fa" stroke="#f3f7fa" stroke-width="2"/>
+<text x="440" y="92" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#17334c">Заявка</text>
+<text x="440" y="123" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">PK application_id</text>
+<text x="440" y="146" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">org_id, создана, автор</text>
+<rect x="428" y="213" width="294" height="140" rx="5" fill="white" stroke="#325c85" stroke-width="2"/>
+<rect x="429" y="214" width="292" height="33" rx="0" fill="#f3f7fa" stroke="#f3f7fa" stroke-width="2"/>
+<text x="440" y="236" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#17334c">Редакция заявки</text>
+<text x="440" y="267" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">PK revision_id</text>
+<text x="440" y="290" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">FK application_id, № редакции</text>
+<text x="440" y="313" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">FK operator_id, FK aircraft_id</text>
+<text x="440" y="336" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">снимки карточек, задание</text>
+<rect x="28" y="444" width="255" height="117" rx="5" fill="white" stroke="#325c85" stroke-width="2"/>
+<rect x="29" y="445" width="253" height="33" rx="0" fill="#f3f7fa" stroke="#f3f7fa" stroke-width="2"/>
+<text x="40" y="467" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#17334c">Набор правил</text>
+<text x="40" y="498" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">PK ruleset_id</text>
+<text x="40" y="521" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">версия, источники, сроки</text>
+<text x="40" y="544" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">правила, контрольная сумма</text>
+<rect x="428" y="437" width="294" height="117" rx="5" fill="white" stroke="#325c85" stroke-width="2"/>
+<rect x="429" y="438" width="292" height="33" rx="0" fill="#f3f7fa" stroke="#f3f7fa" stroke-width="2"/>
+<text x="440" y="460" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#17334c">Проверка</text>
+<text x="440" y="491" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">PK check_id</text>
+<text x="440" y="514" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">FK revision_id, FK ruleset_id</text>
+<text x="440" y="537" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">время, исход, замечания</text>
+<rect x="872" y="437" width="257" height="117" rx="5" fill="white" stroke="#325c85" stroke-width="2"/>
+<rect x="873" y="438" width="255" height="33" rx="0" fill="#f3f7fa" stroke="#f3f7fa" stroke-width="2"/>
+<text x="884" y="460" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="17" fill="#17334c">Документ</text>
+<text x="884" y="491" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">PK document_id, FK check_id</text>
+<text x="884" y="514" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">версия шаблона, ключ файла</text>
+<text x="884" y="537" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">контрольная сумма</text>
+<polyline points="283,287 428,287" fill="none" stroke="#526674" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="298" y="279" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">1</text>
+<text x="406" y="279" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">0..*</text>
+<polyline points="870,287 722,287" fill="none" stroke="#526674" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="855" y="279" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">1</text>
+<text x="744" y="279" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">0..*</text>
+<polyline points="575,163 575,213" fill="none" stroke="#526674" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="588" y="183" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">1</text>
+<text x="588" y="205" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">1..*</text>
+<polyline points="575,353 575,437" fill="none" stroke="#526674" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="588" y="373" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">1</text>
+<text x="588" y="429" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">0..*</text>
+<polyline points="283,490 428,490" fill="none" stroke="#526674" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="298" y="482" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">1</text>
+<text x="406" y="482" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">0..*</text>
+<polyline points="722,490 872,490" fill="none" stroke="#526674" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="737" y="482" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">1</text>
+<text x="850" y="482" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">0..1</text>
+<text x="30" y="632" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Число у конца связи показывает, сколько записей этой сущности соответствует одной записи на другом конце.</text>
+<text x="30" y="661" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">PK — первичный ключ. FK — внешний ключ. org_id задаёт границу организации.</text>
+<text x="30" y="690" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Уникальны пара (application_id, № редакции) и ссылка документа на проверку.</text>
+</svg>
