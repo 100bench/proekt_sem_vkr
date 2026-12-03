@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="365" viewBox="0 0 1130 365" role="img"><title>Повторная заявка · текущий процесс</title><desc>Модель BPMN. Оператор копирует и сверяет документ. Если найдена ошибка, документ возвращается на сверку после исправления.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="28" y="38" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="24" fill="#17334c">Повторная заявка · текущий процесс</text>
+<rect x="24" y="62" width="1082" height="274" rx="0" fill="white" stroke="#abc0ce" stroke-width="2"/>
+<text x="44" y="91" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#17334c">Оператор геодезической компании</text>
+<circle cx="84" cy="166" r="16" stroke="#17334c" stroke-width="2" fill="white"/>
+<text x="84" y="209" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">Получено задание</text>
+<rect x="153" y="130" width="165" height="72" rx="10" fill="#f3f7fa" stroke="#325c85" stroke-width="2"/>
+<text x="235.5" y="161.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Открыть шаблон</text>
+<text x="235.5" y="183.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">и карточки</text>
+<rect x="359" y="130" width="205" height="72" rx="10" fill="#f3f7fa" stroke="#325c85" stroke-width="2"/>
+<text x="461.5" y="161.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Ввести новые данные</text>
+<text x="461.5" y="183.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">и перенести реквизиты</text>
+<rect x="607" y="130" width="169" height="72" rx="10" fill="#f3f7fa" stroke="#325c85" stroke-width="2"/>
+<text x="691.5" y="161.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Вручную сверить</text>
+<text x="691.5" y="183.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">поля комплекта</text>
+<polygon points="872,142 896,166 872,190 848,166" fill="#fff9ea" stroke="#325c85" stroke-width="2"/>
+<text x="872" y="172" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="700" font-size="23" fill="#17334c">×</text>
+<circle cx="1029" cy="166" r="16" stroke="#17334c" stroke-width="4" fill="white"/>
+<text x="1029" y="209" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#17334c">Комплект готов</text>
+<polyline points="100,166 153,166" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="153,166 143.0,161.8 143.0,170.2" fill="#325c85"/>
+<polyline points="318,166 359,166" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="359,166 349.0,161.8 349.0,170.2" fill="#325c85"/>
+<polyline points="564,166 607,166" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="607,166 597.0,161.8 597.0,170.2" fill="#325c85"/>
+<polyline points="776,166 848,166" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="848,166 838.0,161.8 838.0,170.2" fill="#325c85"/>
+<polyline points="896,166 1013,166" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1013,166 1003.0,161.8 1003.0,170.2" fill="#325c85"/>
+<text x="871" y="123" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">Поля согласованы?</text>
+<text x="949" y="154" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">да</text>
+<rect x="608" y="241" width="170" height="54" rx="10" fill="#f3f7fa" stroke="#325c85" stroke-width="2"/>
+<text x="693.0" y="274.0" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#17334c">Исправить поля</text>
+<polyline points="872,190 872,268 778,268" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="778,268 788.0,272.2 788.0,263.8" fill="#325c85"/>
+<text x="890" y="232" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#17334c">нет</text>
+<polyline points="692,241 692,202" fill="none" stroke="#325c85" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="692,202 687.8,212.0 696.2,212.0" fill="#325c85"/>
+</svg>
